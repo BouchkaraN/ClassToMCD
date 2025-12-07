@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<mcd:Entity xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:mcd="http://www.example.org/mcd" name="Personne">
+  <attribute name="Nom" type="EString"/>
+  <attribute name="Prenom" type="EString"/>
+</mcd:Entity>

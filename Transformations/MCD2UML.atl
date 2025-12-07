@@ -1,0 +1,30 @@
+module Rules;
+
+create OUT : MCD from IN : UML;
+
+-- ===========================================================
+-- Règle 1 : Transformer les Classes UML en Entités MCD
+-- ===========================================================
+rule Class2Entity {
+    from
+        c : UML!class
+    to
+        e : MCD!Entity (
+            name <- c.nom,
+            attribute <- c.attribute
+        )
+}
+
+-- ===========================================================
+-- Règle 2 : Transformer les Attributs UML en Attributs MCD
+-- ===========================================================
+rule Attribute2Attribute {
+    from
+        a : UML!Attribute
+    to
+        at : MCD!Attribute (
+            name <- a.name,
+            type <- a.type
+        )
+}
+
